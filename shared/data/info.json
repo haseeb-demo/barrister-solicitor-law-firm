@@ -1,61 +1,61 @@
 {
-  "longitude": 74.4307657,
-  "input_id": "9e8d7ebe-7581-4c94-a512-26b35406833b",
-  "link": "https://www.google.com/maps/place/Barrister+%26+solicitor+law+firm/data=!4m7!3m6!1s0x391911dd23afe41b:0x3861dcc071c122ab!8m2!3d31.5893002!4d74.4307657!16s%2Fg%2F11s1sz8q9b!19sChIJG-SvI90RGTkRqyLBccDcYTg?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
-  "cid": "4062771057965212331",
-  "title": "Barrister & solicitor law firm",
+  "longitude": 74.3469138,
+  "input_id": "10343fe1-0f56-4907-8b7f-03d8cd7f6bf0",
+  "link": "https://www.google.com/maps/place/Barrister+%26+Solicitor+Law+Firm/data=!4m7!3m6!1s0x391905ff82383e35:0x6eaa6607ce6e8a2a!8m2!3d31.5350032!4d74.3469138!16s%2Fg%2F11vc2yvdgh!19sChIJNT44gv8FGTkRKopuzgdmqm4?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "7974298273927039530",
+  "title": "Barrister & Solicitor Law Firm",
   "categories": [
     "Law firm"
   ],
   "category": "Law firm",
-  "address": "sattar, Main Grand Trunk Rd, chungi wara Wara Sittar, Lahore, 54000, Pakistan",
+  "address": "Landmark plaza, Jail Rd, Gulberg III, Lahore, 54000, Pakistan",
   "open_hours": {
     "Friday": [
-      "Open 24 hours"
+      "9 AM–6 PM"
     ],
     "Monday": [
-      "Open 24 hours"
+      "9 AM–6 PM"
     ],
     "Saturday": [
-      "Open 24 hours"
+      "Closed"
     ],
     "Sunday": [
-      "11 AM–7:30 PM"
+      "Closed"
     ],
     "Thursday": [
-      "Open 24 hours"
+      "9 AM–6 PM"
     ],
     "Tuesday": [
-      "Open 24 hours"
+      "9 AM–6 PM"
     ],
     "Wednesday": [
-      "Open 24 hours"
+      "9 AM–6 PM"
     ]
   },
   "popular_times": {},
   "web_site": "",
-  "phone": "+92 308 4290619",
-  "plus_code": "HCQJ+P8 Lahore, Pakistan",
-  "review_count": 1,
+  "phone": "+92 300 4293056",
+  "plus_code": "G8PW+2Q Lahore, Pakistan",
+  "review_count": 13,
   "review_rating": 5,
   "reviews_per_rating": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
-    "5": 1
+    "5": 13
   },
-  "latitude": 31.5893002,
-  "longtitude": 74.4307657,
+  "latitude": 31.5350032,
+  "longtitude": 74.3469138,
   "status": "",
   "description": "",
   "reviews_link": "",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLezRCDcRXlckKWK-xfKJ3CJG3bLJPEUhlcXwIAnrZBjbEO7VX0BbODUv2KWiMMS4uOQXyu5u-RiShBenMtoxxk5sA4g1Piu9Dhfop-SZvpfCApplsfPd8X6OUkDERbykJG4Dmm8=w408-h725-k-no",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfFMHDTwZDFKO6687fCUEitDcGLY5aNVe9JpFypknR3xV5fS8lEAv0nuWliL77aUsCKG6Nx4q5XIbwznrUzRh_zgxi-irBwa7AwaE30HcS9CVRADZgBJ0VqXyufw3IPtGDzSid1=w426-h240-k-no",
   "timezone": "Asia/Karachi",
   "price_range": "",
-  "data_id": "0x391911dd23afe41b:0x3861dcc071c122ab",
+  "data_id": "0x391905ff82383e35:0x6eaa6607ce6e8a2a",
   "street_view_url": "",
-  "place_id": "ChIJG-SvI90RGTkRqyLBccDcYTg",
+  "place_id": "ChIJNT44gv8FGTkRKopuzgdmqm4",
   "images": [],
   "reservations": null,
   "order_online": null,
@@ -64,13 +64,13 @@
     "source": ""
   },
   "owner": {
-    "id": "102456894321837830401",
-    "name": "Barrister & solicitor law firm (Owner)",
-    "link": "https://www.google.com/maps/contrib/102456894321837830401"
+    "id": "",
+    "name": "Barrister & Solicitor Law Firm (Owner)",
+    "link": ""
   },
   "complete_address": {
-    "borough": "chungi wara Wara Sittar",
-    "street": "sattar, Main Grand Trunk Rd",
+    "borough": "Gulberg III",
+    "street": "Landmark plaza, Jail Rd",
     "city": "Lahore",
     "postal_code": "54000",
     "state": "",
@@ -80,24 +80,104 @@
   "about": null,
   "user_reviews": [
     {
-      "Name": "Zeeshan Shafiq",
-      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWuW6LnntEQbuazfcxKwhnCva49Hx9Jxm4DfhtKHaJOcHFKzle4=s120-c-rp-mo-ba12-br100",
+      "Name": "Zain Mughal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWcbNV4U7CFTuDCb5svG9azPsqMHBAcnLNa-txjrWv9YaUAxMdh=s120-c-rp-mo-ba12-br100",
       "Rating": 5,
-      "Description": "",
+      "Description": "By far the most patient and capable attorney that I have ever worked with. Mr. Siddique first takes the time to get to know you and the case. Then he explains the entire plan of action and what we can expect with the results. He is extremely patient and understanding throughout the entire process. Truly blessed to have the opportunity to work with him. Highly recommended!",
       "Images": null,
-      "When": "10 months ago",
-      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BMllqQmpiRkpFVmxoM1NIWmFhMUJRZDBGeVVWRRAB",
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUM3NlBHd3NnRRAB",
       "source": "Google",
       "rating_scale": 5,
       "rating_float": 5,
-      "author_url": "https://www.google.com/maps/contrib/105219100232682532856/reviews?hl=en-US",
-      "posted_at_unix_micros": 1768522338907955,
-      "updated_at_unix_micros": 1768522338907955,
-      "language": "",
+      "author_url": "https://www.google.com/maps/contrib/102667204025213565517/reviews?hl=en-US",
+      "posted_at_unix_micros": 1723436789593456,
+      "updated_at_unix_micros": 1723436789593456,
+      "language": "en",
       "translated_lang": "",
-      "text_original": "",
+      "text_original": "By far the most patient and capable attorney that I have ever worked with. Mr. Siddique first takes the time to get to know you and the case. Then he explains the entire plan of action and what we can expect with the results. He is extremely patient and understanding throughout the entire process. Truly blessed to have the opportunity to work with him. Highly recommended!",
       "text_translated": "",
-      "published_at": "2026-01-16T00:12:18.907955Z"
+      "published_at": "2024-08-12T04:26:29.593456Z"
+    },
+    {
+      "Name": "Haseeb Afzal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUI1gNtNG2iNO6FMjQywMdYoIpgkVAynmYA-co2JCpIJwvwKew=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I have a very Good experience with this Law firm. I have personally met with CEO Mr. Siddique Choudary and he is fully devoted with his work and handled my case very efficiently. I have seen a teamwork in this company. Overall a excellent experience of handling my case.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNia3ZHODd3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101330473813215856921/reviews?hl=en-US",
+      "posted_at_unix_micros": 1721894838374258,
+      "updated_at_unix_micros": 1721894838374258,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have a very Good experience with this Law firm. I have personally met with CEO Mr. Siddique Choudary and he is fully devoted with his work and handled my case very efficiently. I have seen a teamwork in this company. Overall a excellent experience of handling my case.",
+      "text_translated": "",
+      "published_at": "2024-07-25T08:07:18.374258Z"
+    },
+    {
+      "Name": "Muneeb Danish",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXFubeWEljGUU2XJSd8EemEE4KDdJd68YnC4ukbvKclabWZ4Ywq=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Today I visited this law firm and met with Mr Siddique Chaudhry. I discussed my important property matters with him. I’m much satisfied from his visionary approach and grip on property laws. totally recommended.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNibDVMWDdRRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114007838988379710235/reviews?hl=en-US",
+      "posted_at_unix_micros": 1722366299505656,
+      "updated_at_unix_micros": 1722366299505656,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Today I visited this law firm and met with Mr Siddique Chaudhry. I discussed my important property matters with him. I’m much satisfied from his visionary approach and grip on property laws. totally recommended.",
+      "text_translated": "",
+      "published_at": "2024-07-30T19:04:59.505656Z"
+    },
+    {
+      "Name": "Imran Abdul Ghani",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW-Gq_9nFJCVvyj5JTRJTm2sdXsxyXy_w_GqEX6U8IP4YTAZOsuxA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Visited today and found them professional and competent. Siddique Chaudhary stand out for his deep expertise. Highly recommend for legal services.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ3bDl2WThBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/109614571772933789233/reviews?hl=en-US",
+      "posted_at_unix_micros": 1724945606544192,
+      "updated_at_unix_micros": 1724945606544192,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Visited today and found them professional and competent. Siddique Chaudhary stand out for his deep expertise. Highly recommend for legal services.",
+      "text_translated": "",
+      "published_at": "2024-08-29T15:33:26.544192Z"
+    },
+    {
+      "Name": "S Khalid",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJfbgmLQLxXmlUSNqFM0x5ZXo1qUYtvKSDdne5mWIPWFkBlcg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Extremely experience and competent team , Saddiq Sb is a great guy, a gem in this business, handled my matter carefully . Best of luck .",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNmMTU2M2ZnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114017744703173948422/reviews?hl=en-US",
+      "posted_at_unix_micros": 1735819480788078,
+      "updated_at_unix_micros": 1735819480788078,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Extremely experience and competent team , Saddiq Sb is a great guy, a gem in this business, handled my matter carefully . Best of luck .",
+      "text_translated": "",
+      "published_at": "2025-01-02T12:04:40.788078Z"
     }
   ],
   "user_reviews_extended": null,
